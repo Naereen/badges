@@ -71,6 +71,7 @@ A list of badges, with their Markdown code, that can be included in a `README.md
   - [Jetbrains](#jetbrains)
   - [Say thanks](#say-thanks)
   - [Custom Logo](#custom-logo)
+  - [MCP tool budget](#mcp-tool-budget)
   - [Random](#random)
     - [Ages 20-30...](#ages-20-30)
     - [Twitting](#twitting)
@@ -1277,6 +1278,15 @@ A nice badge to give a link to [saythanks.io/to/kennethreitz](https://saythanks.
 ```
 
 ----
+
+## MCP tool budget
+
+Live SVG for an MCP server's tool count, write-tool count, estimated tokens, and grade. This example is the instant form. Replace the query with `url` set to a public Streamable HTTP MCP server to probe that server instead.
+
+[![MCP Budget](https://api.neomorphic.io/api/lab/v1/mcp-budget-badge.svg?tools=3&write=0&tokens=850)](https://api.neomorphic.io/api/lab/v1/mcp-budget-badge.svg?tools=3&write=0&tokens=850)
+```markdown
+[![MCP Budget](https://api.neomorphic.io/api/lab/v1/mcp-budget-badge.svg?tools=3&write=0&tokens=850)](https://api.neomorphic.io/api/lab/v1/mcp-budget-badge.svg?tools=3&write=0&tokens=850)
+```
 
 ## Random
 ### Ages 20-30...
