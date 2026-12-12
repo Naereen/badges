@@ -1327,6 +1327,7 @@ How to create step by step
 
       -  `B64.io <https://b64.io/>`__
       -  `Base64.Guru <https://base64.guru/converter/encode/image/svg>`__
+      -  `Base64Doc SVG to Base64 <https://base64doc.com/svg-to-base64>`__ (100% browser-local, zero uploads)
 
 4. Place the B64 code after the code:
 
