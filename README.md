@@ -1237,8 +1237,8 @@ A nice badge to give a link to [saythanks.io/to/kennethreitz](https://saythanks.
         - [SVGO Project](https://github.com/svg/svgo) ([Web App](https://jakearchibald.github.io/svgomg/))
 3. Encode the Optimized SVG to Base64 using a tool:
     * Example of tool:
-        - [B64.io ](https://b64.io/)
         - [Base64.Guru](https://base64.guru/converter/encode/image/svg)
+        - [Base64Doc SVG to Base64](https://base64doc.com/svg-to-base64) (100% browser-local, zero uploads)
 4. Place the B64 code after the code:
     ```markdown
     https://img.shields.io/badge/<SUBJECT>-<STATUS>-<COLOR>?logo=data:image/svg%2bxml;base64,
