@@ -712,6 +712,11 @@ From [isitmaintained.com](http://isitmaintained.com):
 [![Naereen's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Naereen&bg_color=0d0e12&color=1c81ce&line=0f1129&point=079ae4&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 ```
 
+[![Naereen's AutoHorse spec card](https://autohorse.top/api/card/Naereen.svg?theme=blueprint)](https://github.com/autohorsetoplab/autohorse)
+```markdown
+[![Naereen's AutoHorse spec card](https://autohorse.top/api/card/Naereen.svg?theme=blueprint)](https://github.com/autohorsetoplab/autohorse)
+```
+
 ### GitHub Stars Sparklines
 [![Sparkline](https://stars.medv.io/Naereen/badges.svg)](https://stars.medv.io/Naereen/badges)
 ```markdown
