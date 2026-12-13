@@ -148,9 +148,9 @@ Related Repos: [![RelatedRepos](https://img.shields.io/badge/related-repos-yello
 [![Website lbesson.bitbucket.io](https://img.shields.io/website-up-down-green-red/https/lbesson.bitbucket.io.svg)](https://lbesson.bitbucket.io/)
 ```
 
-[![Website cv.lbesson.qc.to](https://img.shields.io/website-up-down-green-red/http/cv.lbesson.qc.to.svg)](http://cv.lbesson.qc.to/)
+[![Website cv.besson.link](https://img.shields.io/website-up-down-green-red/http/cv.besson.link.svg)](http://cv.besson.link/)
 ```markdown
-[![Website cv.lbesson.qc.to](https://img.shields.io/website-up-down-green-red/http/cv.lbesson.qc.to.svg)](http://cv.lbesson.qc.to/)
+[![Website cv.besson.link](https://img.shields.io/website-up-down-green-red/http/cv.besson.link.svg)](http://cv.besson.link/)
 ```
 
 [![Website fakesite.invalid](https://img.shields.io/website-up-down-green-red/http/fakesite.invalid.svg)](http://fakesite.invalid/)
