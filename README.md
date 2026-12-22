@@ -1061,6 +1061,10 @@ Any [shields.io](https://shields.io/) badge can use a logo image by adding the
 ```markdown
 [![Maven](https://badgen.net/badge/icon/maven?icon=maven&label)](https://https://maven.apache.org/)
 ```
+[![Nano](https://badgen.net/badge/icon/nano?icon=nano&label)](https://nano.org)
+```markdown
+[![Nano](https://badgen.net/badge/icon/nano?icon=nano&label)](https://nano.org)
+```
 [![Npm](https://badgen.net/badge/icon/npm?icon=npm&label)](https://https://npmjs.com/)
 ```markdown
 [![Npm](https://badgen.net/badge/icon/npm?icon=npm&label)](https://https://npmjs.com/)
